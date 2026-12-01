@@ -1,0 +1,15 @@
+.venv/
+.env
+data/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.bin
+mlruns/
+wandb/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
